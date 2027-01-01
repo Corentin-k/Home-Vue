@@ -29,7 +29,7 @@ npm install
 cp .env.example .env
 ```
 
-Renseigner ensuite les variables du fichier `.env` (base de données, secret JWT et port de l'API), sans jamais commiter ce fichier.
+Renseigner ensuite `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` et `JWT` dans `.env`, sans jamais commiter ce fichier. Pour ce lancement, conserver l’API sur le port 3000 et définir `VITE_API_PORT=3000` : le backend lit `PORT` (3000 par défaut), mais plusieurs appels de l’interface utilisent directement `http://localhost:3000`.
 
 ## Lancement
 
