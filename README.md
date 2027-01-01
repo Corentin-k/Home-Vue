@@ -50,7 +50,7 @@ npm run preview    # prévisualisation du build
 
 ## Firmware ESP32
 
-Ouvrir `esp32.ino` dans l'IDE Arduino, renseigner les identifiants Wi-Fi et l'adresse IP statique adaptés au réseau local, puis téléverser sur l'ESP32. Par défaut, le ruban LED est sur le GPIO 2 et le DHT11 sur le GPIO 4.
+Ouvrir `esp32.ino` dans l’IDE Arduino, renseigner les identifiants Wi-Fi, l’adresse IP statique, la passerelle et le masque adaptés au réseau local, puis téléverser sur l’ESP32. Mettre également à jour `ESP32_URL` dans `src/services/esp32Service.ts` pour utiliser cette même adresse : l’interface contacte directement l’ESP32, sans passer par le backend. Par défaut, le ruban LED est sur le GPIO 2 et le DHT11 sur le GPIO 4.
 
 ## État du projet
 
